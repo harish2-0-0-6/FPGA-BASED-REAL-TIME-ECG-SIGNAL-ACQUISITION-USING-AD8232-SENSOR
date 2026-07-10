@@ -25,6 +25,6 @@ This project implements a real-time ECG acquisition and processing system using 
 AD8232 → STM32 (ADC + DMA) → UART → FPGA → USB-to-TTL → Python GUI
 
 ## Done By
-A Hari
-S Harish Raj
-V Harish
+- A Hari
+- S Harish Raj
+- V Harish
